@@ -1,7 +1,7 @@
 # base-bong
 
 Tap **GM** on **Base Mainnet** — each GM earns **10 points** onchain.
-
+ge
 - **3 free GMs per day** (UTC day)
 - **4th GM and later:** **0.0001 ETH** per tap → **20 points**
 - Free GM: **10 points** · anti-spam **10 sec** between taps
